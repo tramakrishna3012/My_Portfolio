@@ -1,8 +1,6 @@
-import { FiTwitter } from "react-icons/fi";
-import { FiInstagram } from "react-icons/fi";
 import { GrLinkedinOption } from "react-icons/gr";
 import { FaGithub } from "react-icons/fa";
-import { FaDiscord } from "react-icons/fa";
+import { SiLeetcode } from "react-icons/si";
 
 
 const Footer = () => {
@@ -41,30 +39,29 @@ const Footer = () => {
       </ul>
 
       <div className="footer__socials mb-[2rem] flex justify-center gap-[1rem] max-sm:mb-[2.2rem]">
-        <a href="" target="_blank" rel="noopener">
-          <FiTwitter />
-        </a>
         <a
           href="https://www.linkedin.com/in/t-rama-krishna/"
           target="_blank"
-          rel="noopener"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn profile"
         >
           <GrLinkedinOption />
         </a>
-
         <a
           href="https://github.com/tramakrishna3012"
           target="_blank"
-          rel="noopener"
+          rel="noopener noreferrer"
+          aria-label="GitHub profile"
         >
           <FaGithub />
         </a>
         <a
-          href="https://discord.com/channels/@tramakrishna3012"
+          href="https://leetcode.com/u/tramakrishna3012/"
           target="_blank"
-          rel="noopener"
+          rel="noopener noreferrer"
+          aria-label="LeetCode profile"
         >
-          <FaDiscord/>
+          <SiLeetcode />
         </a>
       </div>
 

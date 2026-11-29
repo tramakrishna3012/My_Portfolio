@@ -7,48 +7,61 @@ const Portfolio = () => {
       <h2>Projects</h2>
 
       <div className="portfolio__container container grid grid-cols-3 gap-[2.5rem] max-xl:grid-cols-2 max-md:gap-[1.2rem] max-sm:grid-cols-1 max-sm:gap-[1rem]">
-        {portData.map((item) => {
-          let liveUrl: string;
-          if ("liveUrl" in item && typeof item.liveUrl === "string") {
-            liveUrl = item.liveUrl;
-          } else {
-            liveUrl = "#";
-          }
-
-          return (
-            <article
-              key={item.id}
-              className="portfolio__item flex flex-col items-center justify-between p-2"
+        {portData.map((item) => (
+          <article
+            key={item.id}
+            className="portfolio__item flex flex-col items-center justify-between p-2"
+          >
+            <h3 className="m-0 text-center text-lg font-bold text-zinc-100">
+              {item.title}
+            </h3>
+            <p className="mb-3 max-w-[300px] text-center text-sm text-zinc-400">
+              {item.subtitle}
+            </p>
+            <ul
+              className="mb-4 flex max-w-[300px] flex-wrap justify-center gap-1.5"
+              aria-label={`${item.title} tech stack`}
             >
-              <h3 className="m-0 text-lg font-bold text-zinc-100">
-                {item.title}
-              </h3>
-              <p className="mb-4 max-w-[300px] text-center text-sm text-zinc-400">
-                {item.subtitle}
-              </p>
-              <div className="portfolio__item-cta">
-                <a href={item.github} target="_blank">
-                  <button className="btn gap-1 rounded-2xl p-3 outline-none transition duration-400 ease-in hover:text-white max-md:p-2 md:gap-2">
-                    Source Code
-                  </button>
+              {item.tech.map((t) => (
+                <li
+                  key={t}
+                  className="rounded-full border border-zinc-600 px-2 py-0.5 text-xs text-zinc-300"
+                >
+                  {t}
+                </li>
+              ))}
+            </ul>
+            <div className="portfolio__item-cta">
+              <a
+                href={item.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn gap-1 rounded-2xl p-3 outline-none transition duration-400 ease-in hover:text-white max-md:p-2 md:gap-2"
+              >
+                Source Code
+              </a>
+              {item.liveUrl && (
+                <a
+                  href={item.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-primary rounded-2xl max-md:p-2"
+                >
+                  Live Demo
                 </a>
-                <a href={liveUrl} target="_blank">
-                  <button
-                    className="btn btn-primary rounded-2xl disabled:cursor-not-allowed disabled:opacity-50 max-md:p-2"
-                    disabled={!item.liveUrl || item.liveUrl === "#"}
-                  >
-                    Live Demo
-                  </button>
-                </a>
-              </div>
-            </article>
-          );
-        })}
+              )}
+            </div>
+          </article>
+        ))}
       </div>
       <div className="mt-[3.5rem] flex justify-center">
         <p className="text-[#ffffffb8]">
           For more visit{" "}
-          <a href="https://github.com/tramakrishna3012" target="_blank" rel="noopener">
+          <a
+            href="https://github.com/tramakrishna3012"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <span className="cursor-pointer font-bold text-primary">
               My Github Profile✌️
             </span>
