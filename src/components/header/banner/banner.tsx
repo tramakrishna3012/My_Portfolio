@@ -1,7 +1,8 @@
 // import Resume from "../../assets/my-resume.pdf";
 import { motion } from "framer-motion";
 import { useContext } from "react";
-import { FaGithub, FaLinkedinIn, FaTwitter } from "react-icons/fa";
+import { FaGithub, FaLinkedinIn } from "react-icons/fa";
+import { SiLeetcode } from "react-icons/si";
 import { TypeAnimation } from "react-type-animation";
 import { AppContext } from "../../../App";
 import { fadeIn } from "../../../variants";
@@ -50,11 +51,11 @@ const HeaderBanner = () => {
                 sequence={[
                   "Python Developer",
                   2000,
+                  "Full-Stack Developer",
+                  2000,
+                  "Backend Engineer",
+                  2000,
                   "AI-ML Engineer",
-                  2000,
-                  "Data Scientist",
-                  2000,
-                  "Data Analyst",
                   2000,
                 ]}
                 speed={30}
@@ -70,9 +71,9 @@ const HeaderBanner = () => {
               viewport={{ once: false, amount: 0.7 }}
               className="mx-auto mb-8 max-w-lg lg:mx-0"
             >
-              AI Engineer skilled in developing and deploying machine learning
-              solutions. Passionate about leveraging AI to drive innovation,
-              solve complex problems and open source projects.
+              Python and full-stack developer building reliable APIs, real-time
+              apps and AI-powered features with FastAPI, Django, Node.js, React
+              and Flutter.
             </motion.p>
             <motion.div
               variants={fadeIn("up", 0.6)}
@@ -103,23 +104,26 @@ const HeaderBanner = () => {
               <a
                 href="https://github.com/tramakrishna3012"
                 target="_blank"
-                rel="noopener"
+                rel="noopener noreferrer"
+                aria-label="GitHub profile"
               >
                 <FaGithub />
               </a>
               <a
                 href="https://www.linkedin.com/in/t-rama-krishna/"
                 target="_blank"
-                rel="noopener"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn profile"
               >
                 <FaLinkedinIn />
               </a>
               <a
-                href="https://x.com/Rayyan9477"
+                href="https://leetcode.com/u/tramakrishna3012/"
                 target="_blank"
-                rel="noopener"
+                rel="noopener noreferrer"
+                aria-label="LeetCode profile"
               >
-                <FaTwitter />
+                <SiLeetcode />
               </a>
             </motion.div>
           </div>

@@ -22,7 +22,7 @@ const About = () => {
           <div className="about__image w-100 rotate-10 overflow-hidden rounded-2rem hover:rotate-0 hover:duration-600">
             <img
               src={aboutImage}
-              alt="About Me Image"
+              alt="T Rama Krishna"
               className="h-full w-full object-cover"
             />
           </div>
@@ -46,12 +46,15 @@ const About = () => {
             </article>
           </div>
           <p className="my-[2rem] ml-0 mr-[2.6rem] text-[#9b969d] max-md:mx-0 max-md:mb-[1.5rem] max-md:mt-[1rem] max-sm:mx-0 max-sm:my-[1.5rem]">
-          AI Engineer with extensive expertise in Python, TensorFlow, and PyTorch. 
-          Demonstrated success in optimizing deep learning models, reducing inference time by 25%, and developing production-ready ML pipelines using MLflow. 
-          Proficient in implementing computer vision and NLP solutions, with experience in transformers, CNNs, and state-of-the-art frameworks like Hugging Face. 
-          At Mentorness, improved model accuracy by 18% through advanced feature engineering and ensemble techniques. 
-          During my tenure at Ozibook, successfully deployed and scaled AI solutions that reduced customer service response time by 40%. 
-          Passionate about advancing AI technology and developing scalable solutions that drive business innovation.
+          I'm T Rama Krishna (Tatipaka Rama Krishna), a B.Tech Computer Science
+          graduate and Python &amp; full-stack developer. I build backend APIs
+          with FastAPI, Django and Node.js, front-ends with React, Vue and
+          Flutter, and AI features with embeddings, vector search and LLMs.
+          Recent work includes KeyFlow, a cross-platform clipboard-sync
+          platform with CI and cloud deployment; Spotter, a weather-aware
+          truck-routing app; and an attendance analytics API on MongoDB.
+          Previously a Data Science Intern at Personifwy, with J.P. Morgan
+          and KPMG virtual internships through Forage.
           </p>
           <a
             href="#contact"
