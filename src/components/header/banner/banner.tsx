@@ -49,13 +49,13 @@ const HeaderBanner = () => {
               <span className="mr-4 text-white">I am a</span>
               <TypeAnimation
                 sequence={[
-                  "Python Developer",
+                  "Full Stack Software Engineer",
                   2000,
-                  "Full-Stack Developer",
+                  "Python Backend Engineer",
                   2000,
-                  "Backend Engineer",
+                  "FastAPI & PostgreSQL Developer",
                   2000,
-                  "AI-ML Engineer",
+                  "LangGraph & RAG Builder",
                   2000,
                 ]}
                 speed={30}
@@ -71,9 +71,9 @@ const HeaderBanner = () => {
               viewport={{ once: false, amount: 0.7 }}
               className="mx-auto mb-8 max-w-lg lg:mx-0"
             >
-              Python and full-stack developer building reliable APIs, real-time
-              apps and AI-powered features with FastAPI, Django, Node.js, React
-              and Flutter.
+              Full Stack &amp; Python Backend Software Engineer building FastAPI and
+              Flask REST APIs on PostgreSQL and MongoDB, Next.js frontends and
+              LangGraph / RAG services. Based in Bengaluru.
             </motion.p>
             <motion.div
               variants={fadeIn("up", 0.6)}

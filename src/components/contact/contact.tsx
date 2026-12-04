@@ -1,7 +1,7 @@
 import emailjs from "@emailjs/browser";
 import { useState } from "react";
 import toast from "react-hot-toast";
-import { FaDiscord } from "react-icons/fa";
+import { FaGithub } from "react-icons/fa";
 import { ImLinkedin2 } from "react-icons/im";
 import { SiGmail } from "react-icons/si";
 
@@ -77,11 +77,11 @@ const Contact = () => {
             </a>
           </article>
           <article className="contact__option flex flex-col items-center">
-            <FaDiscord className="contact__option-icon mb-[0.5rem] text-[1.5rem]" />
-            <h4>Discord</h4>
-            <h5>T Rama Krishna</h5>
+            <FaGithub className="contact__option-icon mb-[0.5rem] text-[1.5rem]" />
+            <h4>GitHub</h4>
+            <h5>tramakrishna3012</h5>
             <a
-              href="https://discord.com/users/tramakrishna3012"
+              href="https://github.com/tramakrishna3012"
               target="_blank"
               className="inline-block p-[0.5rem] text-[0.9rem]"
               rel="noopener"

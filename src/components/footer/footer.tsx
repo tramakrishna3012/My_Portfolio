@@ -21,18 +21,16 @@ const Footer = () => {
           <a href="#about">ABOUT</a>
         </li>
         <li>
-          <a href="#experience">EXPERIENCE</a>
+          <a href="#experience">SKILLS</a>
         </li>
         <li>
-          <a href="#services">SERVICES</a>
+          <a href="#services">FOCUS</a>
         </li>
         <li>
           <a href="#portfolio">PROJECTS</a>
         </li>
         {/* TODO: Uncomment this line when I receive testimonials */}
-        {/* <li>
-          <a href="#testimonials">TESTIMONIALS</a>
-        </li> */}
+        {/* */}
         <li>
           <a href="#contact">CONTACT</a>
         </li>

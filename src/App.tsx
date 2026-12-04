@@ -2,7 +2,6 @@ import { createContext, useState } from "react";
 import { Toaster } from "react-hot-toast";
 import {
   About,
-  // Testimonials,
   Contact,
   Experience,
   ProfessionalExperience,
@@ -38,7 +37,6 @@ function App() {
         <Services />
         
 
-        {/* <Testimonials /> */}
         <Contact />
         <Footer />
 

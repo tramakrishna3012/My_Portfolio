@@ -1,4 +1,4 @@
-// Featured projects, newest and strongest first.
+// Featured projects, strongest backend work first.
 // liveUrl: leave empty ("") when there is no working public demo; the card then shows Source Code only.
 export type Project = {
   id: string;
@@ -11,29 +11,11 @@ export type Project = {
 
 export const data: Project[] = [
   {
-    id: "keyflow",
-    title: "KeyFlow",
-    subtitle:
-      "Cross-platform session recovery and real-time multi-device clipboard sync with a local-first privacy design.",
-    tech: ["Flutter", "Node.js", "PostgreSQL", "Cloudflare Workers", "CI/CD"],
-    github: "https://github.com/tramakrishna3012/KeyFlow",
-    liveUrl: "https://keyflow.tramakrishna3012.workers.dev",
-  },
-  {
-    id: "spotter",
-    title: "Spotter – Weather-Aware Truck Routing",
-    subtitle:
-      "Full-stack routing app that scores routes against live weather, with an isolated domain layer, Docker and CI.",
-    tech: ["React", "TypeScript", "MapLibre GL", "Django REST", "Docker"],
-    github: "https://github.com/tramakrishna3012/spotter-weather-truck-routing",
-    liveUrl: "",
-  },
-  {
     id: "attendance-api",
     title: "Employee Attendance & Analytics API",
     subtitle:
-      "Attendance tracking, manual regularization with an append-only audit trail, and MongoDB aggregation analytics.",
-    tech: ["FastAPI", "MongoDB", "Python", "Pydantic"],
+      "Race-safe attendance API: compound unique index (duplicate punch-in returns 409), atomic punch-out, optimistic concurrency, append-only audit trail and index-only analytics pipelines.",
+    tech: ["Python", "FastAPI", "MongoDB 7", "Pydantic"],
     github: "https://github.com/tramakrishna3012/hrone-assignment",
     liveUrl: "",
   },
@@ -41,52 +23,37 @@ export const data: Project[] = [
     id: "reconciliation-agent",
     title: "Offline Reconciliation Agent",
     subtitle:
-      "Offline-first record matching using sentence embeddings, FAISS similarity search and optional local-LLM scoring.",
-    tech: ["FastAPI", "FAISS", "Sentence-Transformers", "llama.cpp"],
+      "Ingests CSV/JSON, embeds records, matches them by cosine similarity and returns auto-merge / suggest-merge / no-merge decisions through a /reconcile API, with optional local-LLM scoring.",
+    tech: ["FastAPI", "FAISS", "sentence-transformers", "llama.cpp"],
     github: "https://github.com/tramakrishna3012/Reconciliation-AI",
     liveUrl: "",
   },
   {
-    id: "zomato-clone",
-    title: "Zomato Clone",
+    id: "keyflow",
+    title: "KeyFlow",
     subtitle:
-      "Food-delivery web app with restaurant discovery, cart and orders, JWT auth and a documented REST API.",
-    tech: ["Django REST", "Vue 3", "Pinia", "PostgreSQL"],
+      "Local-first session recovery and clipboard sync with AES-256-GCM encryption, Postgres row-level security and GitHub Actions CI with SonarCloud; 110 Flutter tests and 12 backend test suites passing.",
+    tech: ["Flutter", "Node.js", "Supabase", "Cloudflare Workers", "GitHub Actions"],
+    github: "https://github.com/tramakrishna3012/KeyFlow",
+    liveUrl: "https://keyflow.tramakrishna3012.workers.dev",
+  },
+  {
+    id: "zomato-clone",
+    title: "Food Delivery Platform (Zomato Clone)",
+    subtitle:
+      "20+ REST endpoints with mobile OTP + JWT auth, single-restaurant cart rule, coupon engine, GST pricing, two-step payment flow and order-status lifecycle, documented with Swagger.",
+    tech: ["Django REST", "SimpleJWT", "PostgreSQL", "Vue 3"],
     github: "https://github.com/tramakrishna3012/Zomato-Clone",
     liveUrl: "https://zomato-clone-eight-mu.vercel.app/",
   },
   {
-    id: "jarvis",
-    title: "JARVIS – AI Job Application Platform",
+    id: "spotter",
+    title: "Spotter – Weather-Aware Truck Routing",
     subtitle:
-      "Discovers jobs, tailors resumes with LLMs and tracks applications and referrals end to end.",
-    tech: ["Next.js", "FastAPI", "PostgreSQL", "LLMs"],
-    github: "https://github.com/tramakrishna3012/JARVIS",
-    liveUrl: "https://jarvis-nine-rose.vercel.app/",
-  },
-  {
-    id: "healthcare-chatbot",
-    title: "Swasthya Sampark – Healthcare Chatbot",
-    subtitle:
-      "NLP chatbot that answers health queries and supports appointment booking.",
-    tech: ["Python", "NLP", "Machine Learning"],
-    github: "https://github.com/tramakrishna3012/Healthcare_Chatbot",
-    liveUrl: "",
-  },
-  {
-    id: "hate-speech",
-    title: "Hate Speech Detection",
-    subtitle: "Transformer-based NLP classifier that flags hateful and offensive text.",
-    tech: ["Python", "NLP", "Transformers", "Streamlit"],
-    github: "https://github.com/tramakrishna3012/Hate-Speech-Detection",
-    liveUrl: "",
-  },
-  {
-    id: "multiple-disease",
-    title: "Multiple Disease Prediction",
-    subtitle: "ML models that predict diabetes, heart, Parkinson's and liver disease risk from clinical inputs.",
-    tech: ["Python", "scikit-learn", "Streamlit"],
-    github: "https://github.com/tramakrishna3012/Multiple_Disease_Prediction_System",
+      "Full-stack routing app that scores routes against live weather, with an isolated domain layer, Docker and CI.",
+    tech: ["React", "TypeScript", "Django REST", "Docker"],
+    github: "https://github.com/tramakrishna3012/spotter-weather-truck-routing",
     liveUrl: "",
   },
 ];
+

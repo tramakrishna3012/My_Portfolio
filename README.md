@@ -1,6 +1,6 @@
 # T Rama Krishna – Portfolio
 
-Personal portfolio of **T Rama Krishna (Tatipaka Rama Krishna)**, Python & full-stack developer.
+Personal portfolio of **T Rama Krishna (Tatipaka Rama Krishna)**, Full Stack & Python Backend Software Engineer.
 
 **Live:** https://t-r-krishna.vercel.app
 
@@ -12,9 +12,9 @@ Single-page React 18 + TypeScript app built with Vite and styled with Tailwind C
 
 ## Highlights
 
-- Featured projects: KeyFlow, Spotter, Employee Attendance & Analytics API, Offline Reconciliation Agent, Zomato Clone, JARVIS
+- Featured projects: Employee Attendance & Analytics API, Offline Reconciliation Agent, KeyFlow, Food Delivery Platform (Zomato Clone), Spotter
 - SEO: canonical URL, Open Graph/Twitter cards, JSON-LD `Person` schema, `robots.txt`, `sitemap.xml` and a static crawler fallback in `index.html`
-- Downloadable resume, experience timeline, skills and contact form
+- Downloadable resume, experience, skills, focus areas and contact form
 
 ## Run locally
 

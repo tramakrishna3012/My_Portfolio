@@ -1,7 +1,6 @@
 import { useContext } from "react";
 import { BsFolderCheck } from "react-icons/bs";
 import { FaAward } from "react-icons/fa";
-import { HiOutlineUsers } from "react-icons/hi";
 import { AppContext } from "../../App";
 import aboutImage from "../../assets/about-image.webp";
 
@@ -33,28 +32,28 @@ const About = () => {
             <article className="flex flex-col">
               <div className="about__card h-full flex-1">
                 <FaAward className="about__icon" />
-                <h5>Internship</h5>
-                <small>1+ Years of Experience</small>
+                <h5>Experience</h5>
+                <small>1 year in industry</small>
               </div>
             </article>
             <article className="flex flex-col">
               <div className="about__card h-full flex-1">
                 <BsFolderCheck className="about__icon" />
-                <h5>Projects</h5>
-                <small>20+ Finished Projects</small>
+                <h5>Client apps</h5>
+                <small>3+ shipped to production</small>
               </div>
             </article>
           </div>
           <p className="my-[2rem] ml-0 mr-[2.6rem] text-[#9b969d] max-md:mx-0 max-md:mb-[1.5rem] max-md:mt-[1rem] max-sm:mx-0 max-sm:my-[1.5rem]">
-          I'm T Rama Krishna (Tatipaka Rama Krishna), a B.Tech Computer Science
-          graduate and Python &amp; full-stack developer. I build backend APIs
-          with FastAPI, Django and Node.js, front-ends with React, Vue and
-          Flutter, and AI features with embeddings, vector search and LLMs.
-          Recent work includes KeyFlow, a cross-platform clipboard-sync
-          platform with CI and cloud deployment; Spotter, a weather-aware
-          truck-routing app; and an attendance analytics API on MongoDB.
-          Previously a Data Science Intern at Personifwy, with J.P. Morgan
-          and KPMG virtual internships through Forage.
+            I'm T Rama Krishna (Tatipaka Rama Krishna), a Full Stack &amp; Python
+            Backend Software Engineer in Bengaluru with a B.Tech in Computer
+            Science (2025). I'm a Full Stack Software Developer at InfotechLaunch,
+            working across a NestJS API, Next.js frontend, BullMQ workers and a
+            Python AI service on PostgreSQL. Before that I shipped 3+ production
+            web apps for real estate and financial-services clients as a freelance
+            engineer, with FastAPI and Flask REST APIs on MySQL and MongoDB,
+            deployed on OCI. I also build LLM-powered services with LangGraph,
+            LangChain, RAG and FAISS.
           </p>
           <a
             href="#contact"

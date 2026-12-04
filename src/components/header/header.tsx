@@ -46,7 +46,7 @@ const Header = () => {
                   setActiveNav("#contact");
                 }}
               >
-                Work with Me
+                Contact Me
               </button>
             </a>
           </div>
