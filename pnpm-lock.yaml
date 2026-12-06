@@ -34,8 +34,8 @@ importers:
         version: 14.5.0
     devDependencies:
       '@types/node':
-        specifier: ^20.14.2
-        version: 20.14.2
+        specifier: ^26.6.11
+        version: 26.6.11
       '@types/react':
         specifier: ^18.0.28
         version: 18.3.3
@@ -44,7 +44,7 @@ importers:
         version: 18.3.0
       '@vitejs/plugin-react-swc':
         specifier: ^4.3.3
-        version: 4.3.3(vite@4.5.3(@types/node@20.14.2))
+        version: 4.3.3(vite@4.5.3(@types/node@26.6.11))
       autoprefixer:
         specifier: ^10.7.1
         version: 10.7.1(postcss@8.5.34)
@@ -65,7 +65,7 @@ importers:
         version: 7.0.2
       vite:
         specifier: ^4.3.9
-        version: 4.5.3(@types/node@20.14.2)
+        version: 4.5.3(@types/node@26.6.11)
 
 packages:
 
@@ -349,8 +349,8 @@ packages:
   '@swc/types@0.1.28':
     resolution: {integrity: sha512-V6Mnml8v09QALx6K0elJ7o9K/MkVDtW3t6L+7Ou/JcWtb3xwId2AH4FeOceySd2JaO87IMw4+6vSZxLm34LPbw==}
 
-  '@types/node@20.14.2':
-    resolution: {integrity: sha512-xyu6WAMVwv6AKFLB+e/7ySZVr/0zLCzOa7rSpq6jNwpqOrUbcACDWC+53d4n2QHOnDou0fbIsg8wZu/sxrnI4Q==}
+  '@types/node@26.6.11':
+    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
 
   '@types/prop-types@15.7.12':
     resolution: {integrity: sha512-5zvhXYtRNRluoE/jAp4GVsSduVUzNWKkOZrCDBWYtE7biZywwdC2AcEzg+cSMLFRfVgeAFqpfNabiPjxFddV1Q==}
@@ -1032,8 +1032,8 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
-  undici-types@5.26.5:
-    resolution: {integrity: sha512-JlCMO+ehdEIKqlFxk6IfVoAUVmgz7cU7zD/h9XZ0qzeosSHmUJVOzSQvvYSYWXkFXC+IfLKSIffhv0sVZup6pA==}
+  undici-types@8.9.0:
+    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
   update-browserslist-db@1.4.0:
     resolution: {integrity: sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==}
@@ -1273,9 +1273,9 @@ snapshots:
     dependencies:
       '@swc/counter': 0.1.3
 
-  '@types/node@20.14.2':
+  '@types/node@26.6.11':
     dependencies:
-      undici-types: 5.26.5
+      undici-types: 8.9.0
 
   '@types/prop-types@15.7.12': {}
 
@@ -1348,11 +1348,11 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vitejs/plugin-react-swc@4.3.3(vite@4.5.3(@types/node@20.14.2))':
+  '@vitejs/plugin-react-swc@4.3.3(vite@4.5.3(@types/node@26.6.11))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
       '@swc/core': 1.16.22
-      vite: 4.5.3(@types/node@20.14.2)
+      vite: 4.5.3(@types/node@26.6.11)
     transitivePeerDependencies:
       - '@swc/helpers'
 
@@ -1850,7 +1850,7 @@ snapshots:
       '@typescript/typescript-win32-arm64': 7.0.2
       '@typescript/typescript-win32-x64': 7.0.2
 
-  undici-types@5.26.5: {}
+  undici-types@8.9.0: {}
 
   update-browserslist-db@1.4.0(browserslist@4.29.6):
     dependencies:
@@ -1860,13 +1860,13 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  vite@4.5.3(@types/node@20.14.2):
+  vite@4.5.3(@types/node@26.6.11):
     dependencies:
       esbuild: 0.18.20
       postcss: 8.5.34
       rollup: 3.29.4
     optionalDependencies:
-      '@types/node': 20.14.2
+      '@types/node': 26.6.11
       fsevents: 2.3.3
 
   which@2.0.2:
